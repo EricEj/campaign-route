@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Campaign Route: from address list to visiting route</title>
-<meta name="description" content="Scan a handwritten list, PDF or Excel sheet. Campaign Route finds the names and addresses, puts them in order and opens each stop in Google Maps.">
+<title>CMPIGN: from address list to visiting route</title>
+<meta name="description" content="Scan a handwritten list, PDF or Excel sheet. CMPIGN finds the names and addresses, puts them in order and opens each stop in Google Maps.">
 <style>
 :root { --ink:#14211b; --mute:#4c5b53; --go:#0b6b43; --bg:#f3f6f4; --line:#cfd8d2; }
 * { box-sizing:border-box; }
@@ -14,8 +14,8 @@ h1, h2, h3 { line-height:1.12; letter-spacing:-.02em; text-wrap:balance; margin:
 h1 { font-size:clamp(36px,6.4vw,64px); } h2 { font-size:clamp(28px,4vw,40px); } h3 { font-size:21px; letter-spacing:-.01em; }
 p { margin:12px 0 0; max-width:58ch; }
 a { color:var(--go); } :focus-visible { outline:3px solid #f2a900; outline-offset:3px; }
-header { background:var(--go); color:#fff; padding:28px 0 64px; }
-.name { font-weight:700; margin-bottom:44px; }
+header { background:var(--go); color:#fff; padding:24px 0 44px; }
+.name { font-weight:700; margin-bottom:24px; }
 header p { font-size:20px; }
 .get { display:inline-block; margin-top:28px; padding:17px 28px; border-radius:12px; background:#fff; color:var(--go); font-weight:700; font-size:19px; text-decoration:none; }
 header small { display:block; margin-top:12px; font-size:16px; }
@@ -35,29 +35,27 @@ section { padding:64px 0; } section + section { border-top:1px solid var(--line)
 .diff img { width:100%; height:auto; border-radius:26px; border:8px solid var(--ink); }
 ol.how { padding-left:24px; } .how li { margin-bottom:8px; }
 footer { border-top:1px solid var(--line); padding:28px 0 48px; font-size:16px; }
-.soon, .ios .get, .ios header small, .ios #install { display:none; } .ios .soon { display:block; font-weight:700; }
 @media (max-width:760px) { .turn, .diff { grid-template-columns:1fr; gap:40px; } .diff img { max-width:290px; margin:0 auto; display:block; } section { padding:48px 0; } .get { display:block; text-align:center; } }
 </style>
-<script>if (/iPhone|iPad/.test(navigator.userAgent)) document.documentElement.className = 'ios';</script>
 </head>
 <body>
 <header><div class="wrap">
-  <div class="name">Campaign Route</div>
+  <div class="name">CMPIGN</div>
   <h1>Scan the list. Start the visits.</h1>
   <p>Turn a page of names and addresses into a route, with every stop one tap from Google Maps.</p>
-  <a class="get" href="CampaignRoute.apk" download>Download for Android</a>
+  <a class="get" href="CMPIGN.apk" download>Download for Android</a>
   <small>Free, 24 MB, Android 7 or newer. <a href="#install">How to install</a></small>
-  <p class="soon">The iPhone app is coming to the App Store.</p>
+  <small>The iPhone app is coming to the App Store.</small>
 </div></header>
 <main>
 <section><div class="wrap">
   <h2>From this page to this route</h2>
   <div class="turn">
-    <div class="paper">Ravi Kumar, 221B Baker Street<br>Mary John, 10 Downing Street<br>Sam Lee, Flat 9, Abbey Road</div>
+    <div class="paper">Ravi Kumar, 12 Beach Road<br>Mary John, 7 Church Street<br>Selvi Raj, 30 Temple Road</div>
     <ol class="stops">
-      <li><b>1. Mary John</b>10 Downing Street</li>
-      <li><b>2. Ravi Kumar</b>221B Baker Street</li>
-      <li><b>3. Sam Lee</b>Flat 9, Abbey Road</li>
+      <li><b>1. Mary John</b>7 Church Street</li>
+      <li><b>2. Ravi Kumar</b>12 Beach Road</li>
+      <li><b>3. Selvi Raj</b>30 Temple Road</li>
     </ol>
   </div>
 </div></section>
