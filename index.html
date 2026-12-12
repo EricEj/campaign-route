@@ -35,8 +35,10 @@ section { padding:64px 0; } section + section { border-top:1px solid var(--line)
 .diff img { width:100%; height:auto; border-radius:26px; border:8px solid var(--ink); }
 ol.how { padding-left:24px; } .how li { margin-bottom:8px; }
 footer { border-top:1px solid var(--line); padding:28px 0 48px; font-size:16px; }
+.soon, .ios .get, .ios header small, .ios #install { display:none; } .ios .soon { display:block; font-weight:700; }
 @media (max-width:760px) { .turn, .diff { grid-template-columns:1fr; gap:40px; } .diff img { max-width:290px; margin:0 auto; display:block; } section { padding:48px 0; } .get { display:block; text-align:center; } }
 </style>
+<script>if (/iPhone|iPad/.test(navigator.userAgent)) document.documentElement.className = 'ios';</script>
 </head>
 <body>
 <header><div class="wrap">
@@ -45,6 +47,7 @@ footer { border-top:1px solid var(--line); padding:28px 0 48px; font-size:16px; 
   <p>Turn a page of names and addresses into a route, with every stop one tap from Google Maps.</p>
   <a class="get" href="CampaignRoute.apk" download>Download for Android</a>
   <small>Free, 24 MB, Android 7 or newer. <a href="#install">How to install</a></small>
+  <p class="soon">The iPhone app is coming to the App Store.</p>
 </div></header>
 <main>
 <section><div class="wrap">
