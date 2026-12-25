@@ -17,7 +17,7 @@ a { color:var(--go); } :focus-visible { outline:3px solid #f2a900; outline-offse
 header { background:var(--go); color:#fff; padding:24px 0 44px; }
 .name { font-weight:700; margin-bottom:24px; }
 header p { font-size:20px; }
-.get { display:inline-block; margin-top:28px; padding:17px 28px; border-radius:12px; background:#fff; color:var(--go); font-weight:700; font-size:19px; text-decoration:none; }
+.get { display:inline-block; margin:28px 12px 0 0; padding:17px 28px; border-radius:12px; background:#fff; color:var(--go); font-weight:700; font-size:19px; text-decoration:none; }
 header small { display:block; margin-top:12px; font-size:16px; }
 header small a { color:#fff; }
 section { padding:64px 0; } section + section { border-top:1px solid var(--line); }
@@ -35,7 +35,7 @@ section { padding:64px 0; } section + section { border-top:1px solid var(--line)
 .diff img { width:100%; height:auto; border-radius:26px; border:8px solid var(--ink); }
 ol.how { padding-left:24px; } .how li { margin-bottom:8px; }
 footer { border-top:1px solid var(--line); padding:28px 0 48px; font-size:16px; }
-@media (max-width:760px) { .turn, .diff { grid-template-columns:1fr; gap:40px; } .diff img { max-width:290px; margin:0 auto; display:block; } section { padding:48px 0; } .get { display:block; text-align:center; } }
+@media (max-width:760px) { .turn, .diff { grid-template-columns:1fr; gap:40px; } .diff img { max-width:290px; margin:0 auto; display:block; } section { padding:48px 0; } .get { display:block; text-align:center; margin-right:0; } .get + .get { margin-top:12px; } }
 </style>
 </head>
 <body>
@@ -44,8 +44,9 @@ footer { border-top:1px solid var(--line); padding:28px 0 48px; font-size:16px; 
   <h1>Scan the list. Start the visits.</h1>
   <p>Turn a page of names and addresses into a route, with every stop one tap from Google Maps.</p>
   <a class="get" href="CMPIGN.apk" download>Download for Android</a>
-  <small>Free, 24 MB, Android 7 or newer. <a href="#install">How to install</a></small>
-  <small>The iPhone app is coming to the App Store.</small>
+  <a class="get" href="https://apps.apple.com/in/app/id6846414644">Get it on the App Store</a>
+  <small>Android: version 1.3 (latest), free, 24 MB, Android 7 or newer. <a href="#install">How to install</a></small>
+  <small>iPhone: free on the App Store in India.</small>
 </div></header>
 <main>
 <section><div class="wrap">
@@ -69,7 +70,7 @@ footer { border-top:1px solid var(--line); padding:28px 0 48px; font-size:16px; 
       <dd>The app separates the person's name from the address, so you know who to ask for at each door.</dd>
       <dt>The route is yours to change</dt>
       <dd>Stops are ordered from where you are standing. Drag one to move it, fix a name, or mark it visited.</dd>
-      <dt>Your list stays on your phone</dt>
+      <dt>Your list stays on your phone unless you share it</dt>
       <dd>No account and no server of ours. Only addresses and your location go to the phone's map service, never names or phone numbers.</dd>
     </dl>
   </div>
